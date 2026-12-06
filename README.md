@@ -1,9 +1,8 @@
 # Open Drive
 
-Dual-motor BLDC / FOC controller. Compatible with ODrive 3.5 and SimpleFOC.
+Dual-motor BLDC / FOC controller. Compatible with ODrive 3.5 and SimpleFOC. Single sided fabrication to keep costs down
 
-![Top](https://raw.githubusercontent.com/Agroecology-Lab/Open_drive/refs/heads/main/bldc_motor_cntroller/images/capture-2026-10-25T09_37_45.750Z.jpeg)
-![Bottom](https://raw.githubusercontent.com/Agroecology-Lab/Open_drive/refs/heads/main/bldc_motor_cntroller/images/capture-2026-10-25T09_38_00.756Z.jpeg)
+![Top](https://raw.githubusercontent.com/Agroecology-Lab/Open_drive/refs/heads/placement-pass/bldc_motor_cntroller_v9_20/Screenshot%20From%202026-12-06%2020-21-13.png)
 
 ## Specification
 
