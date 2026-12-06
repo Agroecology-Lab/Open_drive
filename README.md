@@ -4,6 +4,8 @@ Dual-motor BLDC / FOC controller. Compatible with ODrive 3.5 and SimpleFOC. Sing
 
 ![Top](https://raw.githubusercontent.com/Agroecology-Lab/Open_drive/refs/heads/placement-pass/bldc_motor_cntroller_v9_20/Screenshot%20From%202026-12-06%2020-21-13.png)
 
+Use folder with highest number, eg [9_20](https://github.com/Agroecology-Lab/Open_drive/tree/main/bldc_motor_cntroller_v9_20)
+
 ## Specification
 
 | | |
