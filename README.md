@@ -2,7 +2,11 @@
 
 Dual-motor BLDC / FOC controller. Compatible with ODrive 3.5 and SimpleFOC. Single sided fabrication to keep costs down. Can be seen in [Kicanvas preview](https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2FAgroecology-Lab%2FOpen_drive%2Ftree%2Fmain%2Fbldc_motor_cntroller_v9_20)
 
-![Top](https://raw.githubusercontent.com/Agroecology-Lab/Open_drive/refs/heads/placement-pass/bldc_motor_cntroller_v9_20/Screenshot%20From%202026-12-06%2020-21-13.png)
+![Top](https://raw.githubusercontent.com/Agroecology-Lab/Open_drive/refs/heads/main/bldc_motor_cntroller_v9_20/Screenshot%20From%202026-12-06%2020-21-13.png)
+
+
+![Top](https://raw.githubusercontent.com/Agroecology-Lab/Open_drive/refs/heads/main/bldc_motor_cntroller_v9_20/Screenshot%20From%202026-12-06%2020-39-24.png)
+
 
 Use folder with highest number, eg [9_20](https://github.com/Agroecology-Lab/Open_drive/tree/main/bldc_motor_cntroller_v9_20)
 
