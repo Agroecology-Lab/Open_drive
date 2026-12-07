@@ -107,4 +107,4 @@ Based on [X_driver](https://github.com/dj140/X_driver) by Dj140, which is based 
 
 ## License
 
-GPL-3.0. See [LICENSE](LICENSE).
+Obscure non military, otherwise similar to CERN. See [LICENSE](LICENSE).
