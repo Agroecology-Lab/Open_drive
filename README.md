@@ -21,7 +21,7 @@ Use the canonical [`bldc_motor_cntroller`](https://github.com/Agroecology-Lab/Op
 | MCU | `STM32F405RGTx` (`U9`), LQFP-64, 8 MHz ceramic resonator (`Y1`, `CSTCE8M00G55-R0`) |
 | Gate drivers | 2 × `DRV8301DCAR` (`U7` = M0 on `GVDD`, `U8` = M1 on isolated `GVDD_M1`), SPI-configured; `R75`/`R76` 33 Ω 1206 anti-surge (`ERJ-P08F33R0V`, `C3934661`) on `PVDD1` |
 | Power stage | 14 × `BSC030N08NS5` 80 V 3.0 mΩ TDSON-8 N-MOSFET (`C501507`): `Q3`–`Q14` (motor phases, 6 per motor) + `Q1`–`Q2` (brake chopper, ~20–22 A RMS bare-PCB continuous) |
-| Heatsink keepout | 3 mm North/South bar-heatsink keepout around `Q3`–`Q14` (`y = 89.42..102.58 mm`, `H1` to `H4`, marked on `Eco1.User`); only components `<= 1.0 mm` tall (`0603`/`0402`) are permitted inside the corridor |
+| [Heatsink](https://www.aliexpress.com/item/1005006865555310.html) keepout | 3 mm North/South bar-heatsink keepout around `Q3`–`Q14` (`y = 89.42..102.58 mm`, `H1` to `H4`, marked on `Eco1.User`); only components `<= 1.0 mm` tall (`0603`/`0402`) are permitted inside the corridor |
 | Current sense | 4 × 0.5 mΩ 6 W 1% 2512 shunts (`R31`, `R35`, `R52`, `R56`), `DRV8301` internal CSAs |
 | DC bus & motor connectors | `XT90` (`J1`), 2 × `MR60PB-M` (`J3` = M0, `J4` = M1), `DB910-7.62-2P` (`J2`) brake resistor |
 | Bulk capacitance | 61 × 4.7 µF 100 V 1210 MLCCs (+ 2 × `PVDD1` filter caps `C63`, `C108`; 63 total `C385986`) + 4 × 100 µF 100 V SMD electrolytics (`C49`–`C52`) + 13 × 100 nF 100 V 0603 HF caps + 6 × 1 µF 100 V 0805 caps (`C90`, `C91`, `C95`, `C129`, `C130`, `C134`) |
