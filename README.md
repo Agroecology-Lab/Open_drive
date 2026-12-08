@@ -6,7 +6,7 @@ Dual-motor BLDC / FOC controller compatible with ODrive v3.5 / v3.6 and SimpleFO
 
 ![Top](https://raw.githubusercontent.com/Agroecology-Lab/Open_drive/refs/heads/main/bldc_motor_cntroller_v9_23/9_21_3D.png)
 
-![Bottom](https://raw.githubusercontent.com/Agroecology-Lab/Open_drive/refs/heads/main/bldc_motor_cntroller_v9_20/Screenshot%20From%202026-12-06%2020-39-24.png)
+![Bottom](https://raw.githubusercontent.com/Agroecology-Lab/Open_drive/refs/heads/main/bldc_motor_cntroller_v9_25/Screenshot%20From%202026-12-08%2020-36-18.png)
 
 Use the canonical [`bldc_motor_cntroller`](https://github.com/Agroecology-Lab/Open_drive/tree/main/bldc_motor_cntroller) folder or the latest versioned snapshot [`bldc_motor_cntroller_v9_25`](https://github.com/Agroecology-Lab/Open_drive/tree/main/bldc_motor_cntroller_v9_25) (both are synced to `v9_25`).
 
