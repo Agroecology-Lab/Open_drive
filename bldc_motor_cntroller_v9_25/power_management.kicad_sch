@@ -3586,13 +3586,19 @@
 
 (property "Reference" "U2" (at 80.391 56.2102 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Value" "LM5109BSD" (at 80.391 58.5216 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Value" "UCC27211ADRMR" (at 80.391 58.5216 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Footprint" "Package_SON:WSON-8_4x4mm_P0.8mm" (at 80.391 85.852 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27) (italic yes)))) 
 
-(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm5109b.pdf" (at 80.391 70.612 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ucc27211a.pdf" (at 80.391 70.612 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Description" "" (at 80.391 70.612 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "b39440f2-c601-4fb8-b5ce-6339cd0eee73")) (pin "2" (uuid "e95f7c3f-6d53-4146-bde4-71f6f10a4b1a")) (pin "3" (uuid "61f668fd-de73-4dc9-ae34-af0af3dce719")) (pin "4" (uuid "9435929a-937e-477b-bc7f-99f793138446")) (pin "5" (uuid "8710158a-db43-45d9-a3b0-4819e2e75277")) (pin "6" (uuid "2d4a1840-928a-4728-b854-7c9e66a83c84")) (pin "7" (uuid "5e7c57cb-bc4e-45ae-9458-0133e9afe1d5")) (pin "8" (uuid "568fda7d-fb5f-4f13-a65d-6a302e3419bb")) (pin "9" (uuid "6605b54b-9a59-4efe-b7c0-58a4d12d507e")) (instances (project "bldc_motor_cntroller_v9_25" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00005e2d9349" (reference "U2") (unit 1))))) 
+(property "Description" "120V 4A Half-Bridge Gate Driver, VSON-8 4x4mm P0.8mm" (at 80.391 70.612 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "b39440f2-c601-4fb8-b5ce-6339cd0eee73")) (pin "2" (uuid "e95f7c3f-6d53-4146-bde4-71f6f10a4b1a")) (pin "3" (uuid "61f668fd-de73-4dc9-ae34-af0af3dce719")) (pin "4" (uuid "9435929a-937e-477b-bc7f-99f793138446")) (pin "5" (uuid "8710158a-db43-45d9-a3b0-4819e2e75277")) (pin "6" (uuid "2d4a1840-928a-4728-b854-7c9e66a83c84")) (pin "7" (uuid "5e7c57cb-bc4e-45ae-9458-0133e9afe1d5")) (pin "8" (uuid "568fda7d-fb5f-4f13-a65d-6a302e3419bb")) (pin "9" (uuid "6605b54b-9a59-4efe-b7c0-58a4d12d507e")) (instances (project "bldc_motor_cntroller_v9_25" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00005e2d9349" (reference "U2") (unit 1)))) 
+
+(property "Manufacturer" "Texas Instruments" (at 80.391 70.612 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27) (italic yes)))) 
+
+(property "LCSC" "C1848363" (at 80.391 70.612 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27) (italic yes)))) 
+
+(property "MPN" "UCC27211ADRMR" (at 80.391 70.612 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27) (italic yes))))) 
 
 (symbol (lib_id "Device:R") (at 107.569 63.5 270) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "00000000-0000-0000-0000-0000608865c6") 
 
@@ -4210,17 +4216,9 @@
 
 (property "MPN" "0402WGF6803TCE" (at 78.74 175.26 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "c6e709da-2457-448b-91d3-8a6a800b7e99")) (pin "2" (uuid "3819e441-85a2-4673-a964-c0ae0948a2d9")) (instances (project "bldc_motor_cntroller_v9_25" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00005e2d9349" (reference "R10") (unit 1)))) 
 
-(property "Manufacturer" "UNI-ROYAL" (at 78.74 175.26 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-		(property "LCSC" "C4131"
-			(at 78.74 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	) 
+(property "Manufacturer" "UNI-ROYAL" (at 78.74 175.26 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+
+(property "LCSC" "C4131" (at 78.74 175.26 0) (effects (font (size 1.27 1.27)) (hide yes)))) 
 
 (symbol (lib_id "power:GND") (at 25.4 195.58 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "36e06f77-4e49-41f0-b4a4-619f3b7f1dbc") 
 
