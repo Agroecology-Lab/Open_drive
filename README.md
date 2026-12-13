@@ -1,6 +1,6 @@
 # Open Drive
 
-Dual-motor BLDC / FOC controller compatible with ODrive v3.5 / v3.6 and SimpleFOC. Designed for single-sided SMD assembly to keep fabrication and PCBA costs down. $65US a piece at a 20pc order fully fabricated (~$200pc each for just two)
+Dual-motor BLDC / FOC controller compatible with ODrive v3.5 / v3.6 and SimpleFOC. Designed for single-sided SMD assembly to keep fabrication and PCBA costs down. $60US a piece at a 20pc order fully fabricated (~$200pc each for just two)
 
 [KiCanvas preview (`v9_25`)](https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2FAgroecology-Lab%2FOpen_drive%2Ftree%2Fmain%2Fbldc_motor_cntroller_v9_25)
 
