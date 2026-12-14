@@ -1,8 +1,8 @@
 ** Drc report for bldc_motor_cntroller_v9_26.kicad_pcb **
-** Created on 2026-12-14T21:31:56 **
+** Created on 2026-12-14T23:01:04 **
 ** Report includes: Errors, Warnings **
 
-** Found 784 DRC violations **
+** Found 776 DRC violations **
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(92.5000 mm, 96.0000 mm): Reference field of Q10
@@ -93,7 +93,12 @@
     @(177.6400 mm, 72.8887 mm): Segment of C40 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(178.0500 mm, 73.6000 mm): Reference field of C37
+    @(173.4500 mm, 78.6000 mm): Reference field of C93
+    @(173.8600 mm, 79.3113 mm): Segment of C88 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(177.1100 mm, 79.3113 mm): Segment of C93 on F.Silkscreen
+    @(176.7000 mm, 78.6000 mm): Reference field of C97
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(171.5500 mm, 73.6000 mm): Reference field of C35
@@ -102,14 +107,6 @@
     Rule: board setup constraints silk; warning
     @(167.8900 mm, 72.8887 mm): Segment of C35 on F.Silkscreen
     @(168.3000 mm, 73.6000 mm): Reference field of C34
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(170.6100 mm, 79.3113 mm): Segment of C84 on F.Silkscreen
-    @(170.2000 mm, 78.6000 mm): Reference field of C88
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(166.9500 mm, 78.6000 mm): Reference field of C84
-    @(167.3600 mm, 79.3113 mm): Segment of C77 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(180.2000 mm, 56.4500 mm): Segment of U7 on F.Silkscreen
@@ -124,22 +121,20 @@
     @(194.8000 mm, 73.6000 mm): Reference field of C41
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
+    @(170.6100 mm, 79.3113 mm): Segment of C84 on F.Silkscreen
+    @(170.2000 mm, 78.6000 mm): Reference field of C88
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(166.9500 mm, 78.6000 mm): Reference field of C84
+    @(167.3600 mm, 79.3113 mm): Segment of C77 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
     @(167.4877 mm, 51.4519 mm): Reference field of R36
     @(167.3400 mm, 53.0000 mm): Reference field of C82
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(165.0000 mm, 49.3700 mm): Reference field of C60
     @(165.2594 mm, 49.5100 mm): Segment of C61 on F.Silkscreen
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(171.5500 mm, 73.6000 mm): Reference field of C35
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(173.4500 mm, 78.6000 mm): Reference field of C93
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(173.4500 mm, 78.6000 mm): Reference field of C93
-    @(173.8600 mm, 79.3113 mm): Segment of C88 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(212.2029 mm, 36.8099 mm): Polygon of G3 on F.Silkscreen
@@ -210,27 +205,32 @@
     @(187.2450 mm, 52.4850 mm): Reference field of R6
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(177.1100 mm, 72.8887 mm): Segment of C37 on F.Silkscreen
+    @(196.7000 mm, 78.6000 mm): Reference field of C89
+    @(197.1100 mm, 79.3113 mm): Segment of C85 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(174.8000 mm, 73.6000 mm): Reference field of C36
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
+    @(198.4300 mm, 52.0000 mm): Reference field of C15
+    @(198.4400 mm, 52.3350 mm): Segment of Q2 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(174.8000 mm, 73.6000 mm): Reference field of C36
     @(174.3900 mm, 72.8887 mm): Segment of C37 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
+    @(199.9500 mm, 78.6000 mm): Reference field of C94
+    @(200.3600 mm, 79.3113 mm): Segment of C89 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(177.1100 mm, 79.3113 mm): Segment of C93 on F.Silkscreen
-    @(176.7000 mm, 78.6000 mm): Reference field of C97
+    @(201.3000 mm, 73.6000 mm): Reference field of C44
+    @(200.8900 mm, 72.8887 mm): Segment of C42 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(177.1100 mm, 79.3113 mm): Segment of C93 on F.Silkscreen
+    @(198.0500 mm, 73.6000 mm): Reference field of C43
+    @(197.6400 mm, 72.8887 mm): Segment of C44 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
+    @(204.5000 mm, 64.5000 mm): Reference field of C11
+    @(204.7100 mm, 64.6406 mm): Segment of C_AUX1 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(184.6650 mm, 48.6613 mm): Segment of C4 on F.Silkscreen
@@ -239,10 +239,6 @@
     Rule: board setup constraints silk; warning
     @(167.3950 mm, 18.6000 mm): Reference field of C158
     @(167.3000 mm, 18.3000 mm): Reference field of J11
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(204.5000 mm, 64.5000 mm): Reference field of C11
-    @(204.7100 mm, 64.6406 mm): Segment of C_AUX1 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(188.0000 mm, 23.1700 mm): Reference field of R78
@@ -291,26 +287,6 @@
     Rule: board setup constraints silk; warning
     @(171.0000 mm, 96.0000 mm): Reference field of Q6
     @(170.1850 mm, 99.0600 mm): Segment of Q6 on F.Silkscreen
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(196.7000 mm, 78.6000 mm): Reference field of C89
-    @(197.1100 mm, 79.3113 mm): Segment of C85 on F.Silkscreen
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(198.4300 mm, 52.0000 mm): Reference field of C15
-    @(198.4400 mm, 52.3350 mm): Segment of Q2 on F.Silkscreen
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(199.9500 mm, 78.6000 mm): Reference field of C94
-    @(200.3600 mm, 79.3113 mm): Segment of C89 on F.Silkscreen
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(201.3000 mm, 73.6000 mm): Reference field of C44
-    @(200.8900 mm, 72.8887 mm): Segment of C42 on F.Silkscreen
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(198.0500 mm, 73.6000 mm): Reference field of C43
-    @(197.6400 mm, 72.8887 mm): Segment of C44 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(59.6400 mm, 72.8887 mm): Segment of C17 on F.Silkscreen
@@ -601,36 +577,36 @@
     @(179.0000 mm, 75.0750 mm): Pad 2 [GND] of C40 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
+    @(173.4500 mm, 78.6000 mm): Reference field of C93
+    @(172.5000 mm, 80.0750 mm): Pad 1 [VDC] of C88 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(173.4500 mm, 78.6000 mm): Reference field of C93
+    @(172.5000 mm, 77.1250 mm): Pad 2 [GND] of C88 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
     @(168.6000 mm, 66.4000 mm): Reference field of C55
     @(168.6150 mm, 66.4000 mm): Pad 1 [/Motor Driver/SP1] of C54 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(168.3000 mm, 73.6000 mm): Reference field of C34
-    @(169.2500 mm, 75.0750 mm): Pad 2 [GND] of C35 on F.Cu
+    @(171.5500 mm, 73.6000 mm): Reference field of C35
+    @(172.5000 mm, 72.1250 mm): Pad 1 [VDC] of C36 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(168.3000 mm, 73.6000 mm): Reference field of C34
     @(169.2500 mm, 72.1250 mm): Pad 1 [VDC] of C35 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(166.9500 mm, 78.6000 mm): Reference field of C84
-    @(166.0000 mm, 80.0750 mm): Pad 1 [VDC] of C77 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(170.2000 mm, 78.6000 mm): Reference field of C88
-    @(169.2500 mm, 80.0750 mm): Pad 1 [VDC] of C84 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
     @(170.2000 mm, 78.6000 mm): Reference field of C88
     @(169.2500 mm, 77.1250 mm): Pad 2 [GND] of C84 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(166.9500 mm, 78.6000 mm): Reference field of C84
-    @(166.0000 mm, 77.1250 mm): Pad 2 [GND] of C77 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
     @(171.5500 mm, 73.6000 mm): Reference field of C35
     @(172.5000 mm, 75.0750 mm): Pad 2 [GND] of C36 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(168.3000 mm, 73.6000 mm): Reference field of C34
+    @(169.2500 mm, 75.0750 mm): Pad 2 [GND] of C35 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(178.6500 mm, 63.6400 mm): Reference field of C80
@@ -685,24 +661,24 @@
     @(195.7500 mm, 72.1250 mm): Pad 1 [VDC] of C43 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
+    @(166.9500 mm, 78.6000 mm): Reference field of C84
+    @(166.0000 mm, 80.0750 mm): Pad 1 [VDC] of C77 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(170.2000 mm, 78.6000 mm): Reference field of C88
+    @(169.2500 mm, 80.0750 mm): Pad 1 [VDC] of C84 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(166.9500 mm, 78.6000 mm): Reference field of C84
+    @(166.0000 mm, 77.1250 mm): Pad 2 [GND] of C77 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
     @(167.3400 mm, 53.0000 mm): Reference field of C82
     @(167.4500 mm, 52.7150 mm): Pad 2 [/Microcontroller Interface/M0_SO1] of R36 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(167.3400 mm, 53.0000 mm): Reference field of C82
     @(167.4500 mm, 53.6850 mm): Pad 1 [Net-(U7-SO1)] of R36 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(171.5500 mm, 73.6000 mm): Reference field of C35
-    @(172.5000 mm, 72.1250 mm): Pad 1 [VDC] of C36 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(173.4500 mm, 78.6000 mm): Reference field of C93
-    @(172.5000 mm, 80.0750 mm): Pad 1 [VDC] of C88 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(173.4500 mm, 78.6000 mm): Reference field of C93
-    @(172.5000 mm, 77.1250 mm): Pad 2 [GND] of C88 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(204.5000 mm, 36.4000 mm): Reference field of U12
@@ -801,6 +777,58 @@
     @(180.0000 mm, 96.6500 mm): Pad [<no net>] of Q5 on F.Mask
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
+    @(199.9500 mm, 78.6000 mm): Reference field of C94
+    @(199.0000 mm, 80.0750 mm): Pad 1 [VDC] of C89 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(199.9500 mm, 78.6000 mm): Reference field of C94
+    @(199.0000 mm, 77.1250 mm): Pad 2 [GND] of C89 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(193.4500 mm, 78.6000 mm): Reference field of C85
+    @(192.5000 mm, 80.0750 mm): Pad 1 [VDC] of C78 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(193.4500 mm, 78.6000 mm): Reference field of C85
+    @(192.5000 mm, 77.1250 mm): Pad 2 [GND] of C78 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(192.4800 mm, 52.0100 mm): Reference field of U2
+    @(192.5000 mm, 52.0000 mm): Pad 9 [GND] of U2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(198.4300 mm, 52.0000 mm): Reference field of C15
+    @(197.0000 mm, 52.7750 mm): Pad 2 [/Power Management/HS] of C15 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(198.4300 mm, 52.0000 mm): Reference field of C15
+    @(197.0000 mm, 51.2250 mm): Pad 1 [Net-(D3-K)] of C15 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(198.4300 mm, 52.0000 mm): Reference field of C15
+    @(198.6000 mm, 51.9050 mm): Pad 4 [Net-(Q2-G)] of Q2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(198.0100 mm, 48.6000 mm): Reference field of R14
+    @(198.6000 mm, 49.3650 mm): Pad 2 [GND] of Q2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(188.5000 mm, 51.9100 mm): Reference field of C162
+    @(188.1150 mm, 52.5000 mm): Pad 1 [GND] of R6 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(188.5000 mm, 51.9100 mm): Reference field of C162
+    @(189.0850 mm, 52.5000 mm): Pad 2 [U3_HI_DRV] of R6 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(188.5000 mm, 51.9100 mm): Reference field of C162
+    @(190.6000 mm, 51.6000 mm): Pad 2 [U3_HI_DRV] of U2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(188.5000 mm, 51.9100 mm): Reference field of C162
+    @(190.6000 mm, 52.4000 mm): Pad 3 [U3_LI_DRV] of U2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
     @(178.0500 mm, 73.6000 mm): Reference field of C37
     @(179.0000 mm, 72.1250 mm): Pad 1 [VDC] of C40 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
@@ -814,11 +842,35 @@
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(176.7000 mm, 78.6000 mm): Reference field of C97
-    @(175.7500 mm, 80.0750 mm): Pad 1 [VDC] of C93 on F.Cu
+    @(175.7500 mm, 77.1250 mm): Pad 2 [GND] of C93 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(176.7000 mm, 78.6000 mm): Reference field of C97
-    @(175.7500 mm, 77.1250 mm): Pad 2 [GND] of C93 on F.Cu
+    @(175.7500 mm, 80.0750 mm): Pad 1 [VDC] of C93 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(201.3000 mm, 73.6000 mm): Reference field of C44
+    @(202.2500 mm, 75.0750 mm): Pad 2 [GND] of C42 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(201.3000 mm, 73.6000 mm): Reference field of C44
+    @(202.2500 mm, 72.1250 mm): Pad 1 [VDC] of C42 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(198.0500 mm, 73.6000 mm): Reference field of C43
+    @(199.0000 mm, 75.0750 mm): Pad 2 [GND] of C44 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(198.0500 mm, 73.6000 mm): Reference field of C43
+    @(199.0000 mm, 72.1250 mm): Pad 1 [VDC] of C44 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(204.5000 mm, 64.5000 mm): Reference field of C11
+    @(204.2000 mm, 65.2750 mm): Pad 1 [VDC] of C_AUX1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(204.5000 mm, 64.5000 mm): Reference field of C11
+    @(204.2000 mm, 63.7250 mm): Pad 2 [GND] of C_AUX1 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(162.0200 mm, 25.0800 mm): Reference field of R70
@@ -927,82 +979,6 @@
     Local override; warning
     @(152.6850 mm, 99.0600 mm): Segment of Q7 on F.Silkscreen
     @(150.0000 mm, 96.6500 mm): Pad [<no net>] of Q7 on F.Mask
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(199.9500 mm, 78.6000 mm): Reference field of C94
-    @(199.0000 mm, 80.0750 mm): Pad 1 [VDC] of C89 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(199.9500 mm, 78.6000 mm): Reference field of C94
-    @(199.0000 mm, 77.1250 mm): Pad 2 [GND] of C89 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(193.4500 mm, 78.6000 mm): Reference field of C85
-    @(192.5000 mm, 80.0750 mm): Pad 1 [VDC] of C78 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(193.4500 mm, 78.6000 mm): Reference field of C85
-    @(192.5000 mm, 77.1250 mm): Pad 2 [GND] of C78 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(192.4800 mm, 52.0100 mm): Reference field of U2
-    @(192.5000 mm, 52.0000 mm): Pad 9 [GND] of U2 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(198.4300 mm, 52.0000 mm): Reference field of C15
-    @(197.0000 mm, 52.7750 mm): Pad 2 [/Power Management/HS] of C15 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(198.4300 mm, 52.0000 mm): Reference field of C15
-    @(197.0000 mm, 51.2250 mm): Pad 1 [Net-(D3-K)] of C15 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(198.4300 mm, 52.0000 mm): Reference field of C15
-    @(198.6000 mm, 51.9050 mm): Pad 4 [Net-(Q2-G)] of Q2 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(198.0100 mm, 48.6000 mm): Reference field of R14
-    @(198.6000 mm, 49.3650 mm): Pad 2 [GND] of Q2 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(188.5000 mm, 51.9100 mm): Reference field of C162
-    @(188.1150 mm, 52.5000 mm): Pad 1 [GND] of R6 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(188.5000 mm, 51.9100 mm): Reference field of C162
-    @(189.0850 mm, 52.5000 mm): Pad 2 [U3_HI_DRV] of R6 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(188.5000 mm, 51.9100 mm): Reference field of C162
-    @(190.6000 mm, 51.6000 mm): Pad 2 [U3_HI_DRV] of U2 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(188.5000 mm, 51.9100 mm): Reference field of C162
-    @(190.6000 mm, 52.4000 mm): Pad 3 [U3_LI_DRV] of U2 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(201.3000 mm, 73.6000 mm): Reference field of C44
-    @(202.2500 mm, 75.0750 mm): Pad 2 [GND] of C42 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(201.3000 mm, 73.6000 mm): Reference field of C44
-    @(202.2500 mm, 72.1250 mm): Pad 1 [VDC] of C42 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(198.0500 mm, 73.6000 mm): Reference field of C43
-    @(199.0000 mm, 75.0750 mm): Pad 2 [GND] of C44 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(198.0500 mm, 73.6000 mm): Reference field of C43
-    @(199.0000 mm, 72.1250 mm): Pad 1 [VDC] of C44 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(204.5000 mm, 64.5000 mm): Reference field of C11
-    @(204.2000 mm, 65.2750 mm): Pad 1 [VDC] of C_AUX1 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(204.5000 mm, 64.5000 mm): Reference field of C11
-    @(204.2000 mm, 63.7250 mm): Pad 2 [GND] of C_AUX1 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(57.3000 mm, 71.2600 mm): Reference field of C109
@@ -2035,7 +2011,7 @@
     @(157.8500 mm, 105.6500 mm): Footprint NT1
 [lib_footprint_mismatch]: Footprint 'NetTie-2_SMD_Pad0.5mm' does not match copy in library 'NetTie'
     Local override; warning
-    @(164.8000 mm, 66.4000 mm): Footprint NT4
+    @(128.1500 mm, 111.3500 mm): Footprint NT4
 [lib_footprint_mismatch]: Footprint 'NetTie-2_SMD_Pad0.5mm' does not match copy in library 'NetTie'
     Local override; warning
     @(157.8500 mm, 111.3500 mm): Footprint NT2
@@ -2353,7 +2329,7 @@
     @(167.4000 mm, 20.8000 mm): Footprint C156
 [lib_footprint_mismatch]: Footprint 'NetTie-2_SMD_Pad0.5mm' does not match copy in library 'NetTie'
     Local override; warning
-    @(46.8000 mm, 66.4000 mm): Footprint NT8
+    @(10.1500 mm, 111.3500 mm): Footprint NT8
 [lib_footprint_mismatch]: Footprint 'batt' does not match copy in library 'bldc_motor_cntroller'
     Local override; warning
     @(212.5000 mm, 40.0000 mm): Footprint G3
@@ -2542,16 +2518,25 @@
     @(93.1150 mm, 42.9000 mm): Track [GND] on F.Cu, length 0.0050 mm
 [via_dangling]: Via is not connected or connected on only one layer
     Local override; warning
-    @(188.3200 mm, 49.1100 mm): Via [GND] on F.Cu - B.Cu
-[via_dangling]: Via is not connected or connected on only one layer
-    Local override; warning
-    @(187.2815 mm, 48.2665 mm): Via [GND] on F.Cu - B.Cu
+    @(163.5030 mm, 66.3200 mm): Via [GND] on F.Cu - B.Cu
 [via_dangling]: Via is not connected or connected on only one layer
     Local override; warning
     @(161.9850 mm, 59.5000 mm): Via [GND] on F.Cu - B.Cu
 [via_dangling]: Via is not connected or connected on only one layer
     Local override; warning
+    @(187.2815 mm, 48.2665 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
     @(164.5000 mm, 62.7000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(188.3200 mm, 49.1100 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(45.4160 mm, 67.0685 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(163.5030 mm, 65.4725 mm): Via [GND] on F.Cu - B.Cu
 [track_dangling]: Track has unconnected end
     Local override; warning
     @(95.1200 mm, 48.8630 mm): Track [GND] on B.Cu, length 0.0525 mm
@@ -2567,9 +2552,6 @@
 [track_dangling]: Track has unconnected end
     Local override; warning
     @(128.0000 mm, 77.4700 mm): Track [/Microcontroller Interface/M0_TEMP] on F.Cu, length 2.0000 mm
-[track_dangling]: Track has unconnected end
-    Local override; warning
-    @(166.4150 mm, 69.8380 mm): Track [/Motor Driver/SP2] on F.Cu, length 0.5620 mm
 [track_dangling]: Track has unconnected end
     Local override; warning
     @(168.3470 mm, 70.4000 mm): Track [/Motor Driver/SP1] on F.Cu, length 0.2680 mm
@@ -2633,9 +2615,6 @@
 [track_dangling]: Track has unconnected end
     Local override; warning
     @(50.0780 mm, 70.4000 mm): Track [/Motor_Driver2/SP1] on F.Cu, length 0.5370 mm
-[track_dangling]: Track has unconnected end
-    Local override; warning
-    @(48.4150 mm, 70.4000 mm): Track [/Motor_Driver2/SP2] on F.Cu, length 0.5620 mm
 [via_dangling]: Via is not connected or connected on only one layer
     Local override; warning
     @(47.6000 mm, 63.2000 mm): Via [/Motor_Driver2/SL_C] on F.Cu - B.Cu
@@ -2658,7 +2637,19 @@
     Local override; warning
     @(1.0000 mm, 15.5500 mm): Zone [GND] on In1.Cu, priority 0
 
-** Found 0 unconnected pads **
+** Found 3 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.6500 mm, 111.3500 mm): Pad 1 [/Motor Driver/SP2] of NT4 on F.Cu
+    @(166.4150 mm, 66.4000 mm): Pad 1 [/Motor Driver/SP2] of C55 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(166.4150 mm, 66.4000 mm): Pad 1 [/Motor Driver/SP2] of C55 on F.Cu
+    @(166.7500 mm, 63.3227 mm): Pad 30 [/Motor Driver/SP2] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(9.6500 mm, 111.3500 mm): Pad 1 [/Motor_Driver2/SP2] of NT8 on F.Cu
+    @(48.4150 mm, 66.4000 mm): Pad 1 [/Motor_Driver2/SP2] of C101 on F.Cu
 
 ** Found 0 Footprint errors **
 
