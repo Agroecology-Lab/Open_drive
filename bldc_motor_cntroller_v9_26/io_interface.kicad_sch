@@ -2896,9 +2896,9 @@
 
 (property "Description" "" (at 193.04 182.88 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "e7903d7a-b117-452f-91b1-0c10e0d98c78")) (instances (project "" (path "/e0012e17-4317-4e7f-a33f-fea9eab2a834" (reference "#PWR284") (unit 1))) (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00005e2d92a8" (reference "#PWR284") (unit 1))))) 
 
-(label "GPIO_1" (at 215.9 170.18 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid d0ad8c8b-f848-47c3-8d26-b7f0db43e1cd)) 
+(label "GPIO_1" (at 218.44 200.66 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid d0ad8c8b-f848-47c3-8d26-b7f0db43e1cd)) 
 
-(label "GPIO_2" (at 215.9 172.72 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 231229fb-355f-47f6-8d91-ec99fb76aaa4)) 
+(label "GPIO_2" (at 218.44 203.2 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 231229fb-355f-47f6-8d91-ec99fb76aaa4)) 
 
 (label "GPIO_3" (at 215.9 175.26 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid e9d11b5f-f78d-4dda-9c22-36e1c8c8ff3a)) 
 
@@ -2958,4 +2958,48 @@
 
 (property "Datasheet" "" (at 254.0 182.88 0) (effects (font (size 1.27 1.27)) hide)) 
 
-(property "Description" "" (at 254.0 182.88 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "52c15285-ec70-451f-9eaf-ab513668f7e7")) (instances (project "" (path "/e0012e17-4317-4e7f-a33f-fea9eab2a834" (reference "#PWR288") (unit 1))) (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00005e2d92a8" (reference "#PWR288") (unit 1))))))
+(property "Description" "" (at 254.0 182.88 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "52c15285-ec70-451f-9eaf-ab513668f7e7")) (instances (project "" (path "/e0012e17-4317-4e7f-a33f-fea9eab2a834" (reference "#PWR288") (unit 1))) (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00005e2d92a8" (reference "#PWR288") (unit 1))))) 
+
+(symbol (lib_id "Power_Protection:USBLC6-2SC6") (at 223.52 200.66 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "c439ab1e-9a5d-44c0-8989-699c7efc6d47") 
+
+(property "Reference" "U18" (at 223.51999999999998 209.034 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "USBLC6-2SC6" (at 223.51999999999998 211.574 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 223.52 200.66 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf" (at 223.52 200.66 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "2-Ch ESD Protection Array for J6 GPIO_1/2, SOT-23-6" (at 223.52 200.66 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "d88c3860-6b9b-449c-b9ca-f8ebb8945f88")) (pin "2" (uuid "fb4f78fd-3303-4d47-98dd-d0fa02b35d3a")) (pin "3" (uuid "03241fba-ba73-44fe-b5fd-460a3ed6083b")) (pin "4" (uuid "1d24a630-799b-473d-bf32-cc15c74a6881")) (pin "5" (uuid "97faa7ef-1bb9-4583-ba4e-c4824aa87846")) (pin "6" (uuid "a27da076-b94d-41e6-bf40-273e4bb2562a")) (instances (project "" (path "/e0012e17-4317-4e7f-a33f-fea9eab2a834" (reference "U18") (unit 1))) (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00005e2d92a8" (reference "U18") (unit 1)))) 
+
+(property "MPN" "USBLC6-2SC6" (at 223.52 200.66 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Manufacturer" "STMicroelectronics" (at 223.52 200.66 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C2827654" (at 223.52 200.66 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC_Part__" "C2827654" (at 223.52 200.66 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "power:+3.3V") (at 223.52 195.58 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "6cd75d98-0757-48f0-b67c-b43ba27b84e9") 
+
+(property "Reference" "#PWR289" (at 226.86 193.04 0.0) (effects (font (size 1.27 1.27)) (justify left) hide)) 
+
+(property "Value" "+3.3V" (at 226.86 195.58 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "" (at 223.52 195.58 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "" (at 223.52 195.58 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 223.52 195.58 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "8bebc704-0aed-43a5-93c5-ed64db6e08ad")) (instances (project "" (path "/e0012e17-4317-4e7f-a33f-fea9eab2a834" (reference "#PWR289") (unit 1))) (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00005e2d92a8" (reference "#PWR289") (unit 1))))) 
+
+(symbol (lib_id "power:GND") (at 223.52 208.28 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "42f12bd7-1e72-407b-a356-706b4c6ce7ef") 
+
+(property "Reference" "#PWR290" (at 226.85999999999999 208.28 0.0) (effects (font (size 1.27 1.27)) (justify left) hide)) 
+
+(property "Value" "GND" (at 226.06 208.28 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "" (at 223.52 208.28 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "" (at 223.52 208.28 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 223.52 208.28 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "2768fa68-1da9-4de7-8015-33d6438033bd")) (instances (project "" (path "/e0012e17-4317-4e7f-a33f-fea9eab2a834" (reference "#PWR290") (unit 1))) (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00005e2d92a8" (reference "#PWR290") (unit 1))))) (no_connect (at 228.6 203.2) (uuid 33855532-004b-4ca7-88a2-2396b1a4f66f)) (no_connect (at 228.6 200.66) (uuid 52ddf334-ed82-49a5-aac1-70e982ba6961)) (no_connect (at 215.9 170.18) (uuid 77308449-1290-43b5-98ba-82f56e6816f3)) (no_connect (at 215.9 172.72) (uuid 3cfc9647-5c18-478c-96a9-707117eafdb0)))

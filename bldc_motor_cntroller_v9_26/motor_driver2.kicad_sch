@@ -808,8 +808,6 @@
 
 (text "FET Gate Charge Total= 41nC.nGate Driver avg current = 41nC x 6 x sw Freq" (exclude_from_sim no) (at 19.05 184.15 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "59808757-95f0-438d-8822-11f39cdcd446")) 
 
-(text "MP30 can handle 30A peak and 15A cont.nif more current is needed, the connector ncan be changed." (exclude_from_sim no) (at 186.69 163.83 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "83de3eed-b1f9-4f8e-b56e-2b1b4066a4be")) 
-
 (text "with careful placement a single GND plane nis better than spliting the GND into analognand digital. providing better lowest nimpedence path for each current loop." (exclude_from_sim no) (at 176.53 140.97 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b6abaf6e-3242-4692-a6f1-c3d0a4045d8c")) 
 
 (junction (at 198.12 74.93) (diameter 0) (color 0 0 0 0) (uuid "06563cc7-c574-4950-93e0-8eb4f55b9544")) 
@@ -826,8 +824,6 @@
 
 (junction (at 198.12 60.96) (diameter 0) (color 0 0 0 0) (uuid "1c048e53-0a0c-4a11-ae79-7f92e6fbf278")) 
 
- 
-
 (junction (at 96.52 135.89) (diameter 0) (color 0 0 0 0) (uuid "63ad5f5d-2e4b-400d-98f6-24e206c341f0")) 
 
 (junction (at 101.6 180.213) (diameter 0) (color 0 0 0 0) (uuid "6f7b160a-523d-4123-b6c9-04edb299ebfb")) 
@@ -835,8 +831,6 @@
 (junction (at 171.45 125.73) (diameter 0) (color 0 0 0 0) (uuid "7a8472b7-3d8d-47d3-aa1c-1aa06004939a")) 
 
 (junction (at 63.5 153.67) (diameter 0) (color 0 0 0 0) (uuid "8e2b06ff-e799-4ebf-baef-40adea50c2c2")) 
-
- 
 
 (junction (at 124.46 186.69) (diameter 0) (color 0 0 0 0) (uuid "901d523b-0cc0-43de-bd5e-e0c317044742")) 
 
@@ -987,8 +981,6 @@
 (xy 151.13 54.61) 
 
 (xy 135.89 54.61)) (stroke (width 0) (type default)) (uuid "262662a2-c50c-4e5d-b2f2-d32f97528aef")) 
-
- 
 
 (wire (pts 
 
@@ -1368,8 +1360,6 @@
 
 (xy 167.64 110.49)) (stroke (width 0) (type default)) (uuid "a33fd635-4041-4b4f-9600-c180471663c4")) 
 
- 
-
 (wire (pts 
 
 (xy 182.88 77.47) 
@@ -1441,8 +1431,6 @@
 (xy 167.64 31.75) 
 
 (xy 135.89 31.75)) (stroke (width 0) (type default)) (uuid "b5dcc27d-998b-4f9a-b77f-64d82661f1d4")) 
-
- 
 
 (wire (pts 
 
@@ -1810,7 +1798,7 @@
 
 (global_label "GVDD_M1" (shape passive) (at 146.05 20.32 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "42f4962a-9b38-40d4-9b5a-46a82d0337d6") 
 
-(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 146.05 20.32 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) (hierarchical_label "PWM_BH" (shape input) (at 66.04 85.09 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "1092448a-6d28-4a11-b460-df2ddc5a639e")) (hierarchical_label "SPI_MOSI" (shape input) (at 171.45 67.31 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "377eb5e2-97b4-45a7-b341-acd6dc62f28c")) (hierarchical_label "nOCTW" (shape output) (at 215.9 77.47 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3c0d7ffe-d4ed-4ed7-80f7-f6041c52a8fb")) (hierarchical_label "SPI_SCK" (shape input) (at 171.45 64.77 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3f83bcc5-65ed-4c0d-b11f-d479115dbe03")) (hierarchical_label "PWM_CL" (shape input) (at 66.04 80.01 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "4ea1e357-3b82-474a-b3b4-420ef0128ca4")) (hierarchical_label "CSENSE_1" (shape output) (at 176.53 110.49 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5669dbb5-fb40-4740-9b13-c1394288b4d9")) (hierarchical_label "PWM_AL" (shape input) (at 66.04 74.93 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "5a084e33-4c6f-4e9c-b967-2e111c68771e")) (hierarchical_label "PWM_CH" (shape input) (at 66.04 87.63 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "749b8369-fa0d-44f4-9199-2b8df048b3aa")) (hierarchical_label "PWM_BL" (shape input) (at 66.04 77.47 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "8d5ae66d-eba8-4e5f-919b-33df3e9c0ef1")) (hierarchical_label "SPI_nCS" (shape input) (at 171.45 62.23 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "931f872c-ab4e-47a6-8c90-267332334ed0")) (hierarchical_label "TEMP_SENSE" (shape output) (at 252.73 62.23 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "94932c83-16dd-4e08-acda-415666119d10")) (hierarchical_label "CSENSE_2" (shape output) (at 176.53 125.73 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9d78f3a9-3aa8-4662-8bf8-eabcce901e48")) (hierarchical_label "SPI_MISO" (shape output) (at 171.45 69.85 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c90a7503-e270-4370-9b06-4d489dce2dc8")) (hierarchical_label "PWM_AH" (shape input) (at 66.04 82.55 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d25e6bf3-7ebb-437c-97fb-afc9ec35e71d")) (hierarchical_label "nFAULT" (shape output) (at 215.9 74.93 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d76915f9-480b-44a6-8e34-ffae1d53079d")) (hierarchical_label "EN_GATE" (shape input) (at 58.42 30.48 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e3ec9898-c4fa-4b7e-80fb-42ae8d91bac1"))  
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 146.05 20.32 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) (hierarchical_label "PWM_BH" (shape input) (at 66.04 85.09 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "1092448a-6d28-4a11-b460-df2ddc5a639e")) (hierarchical_label "SPI_MOSI" (shape input) (at 171.45 67.31 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "377eb5e2-97b4-45a7-b341-acd6dc62f28c")) (hierarchical_label "nOCTW" (shape output) (at 215.9 77.47 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3c0d7ffe-d4ed-4ed7-80f7-f6041c52a8fb")) (hierarchical_label "SPI_SCK" (shape input) (at 171.45 64.77 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3f83bcc5-65ed-4c0d-b11f-d479115dbe03")) (hierarchical_label "PWM_CL" (shape input) (at 66.04 80.01 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "4ea1e357-3b82-474a-b3b4-420ef0128ca4")) (hierarchical_label "CSENSE_1" (shape output) (at 176.53 110.49 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5669dbb5-fb40-4740-9b13-c1394288b4d9")) (hierarchical_label "PWM_AL" (shape input) (at 66.04 74.93 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "5a084e33-4c6f-4e9c-b967-2e111c68771e")) (hierarchical_label "PWM_CH" (shape input) (at 66.04 87.63 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "749b8369-fa0d-44f4-9199-2b8df048b3aa")) (hierarchical_label "PWM_BL" (shape input) (at 66.04 77.47 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "8d5ae66d-eba8-4e5f-919b-33df3e9c0ef1")) (hierarchical_label "SPI_nCS" (shape input) (at 171.45 62.23 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "931f872c-ab4e-47a6-8c90-267332334ed0")) (hierarchical_label "TEMP_SENSE" (shape output) (at 252.73 62.23 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "94932c83-16dd-4e08-acda-415666119d10")) (hierarchical_label "CSENSE_2" (shape output) (at 176.53 125.73 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9d78f3a9-3aa8-4662-8bf8-eabcce901e48")) (hierarchical_label "SPI_MISO" (shape output) (at 171.45 69.85 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c90a7503-e270-4370-9b06-4d489dce2dc8")) (hierarchical_label "PWM_AH" (shape input) (at 66.04 82.55 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d25e6bf3-7ebb-437c-97fb-afc9ec35e71d")) (hierarchical_label "nFAULT" (shape output) (at 215.9 74.93 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d76915f9-480b-44a6-8e34-ffae1d53079d")) (hierarchical_label "EN_GATE" (shape input) (at 58.42 30.48 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e3ec9898-c4fa-4b7e-80fb-42ae8d91bac1")) 
 
 (symbol (lib_id "power:GND") (at 158.75 25.4 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "00000000-0000-0000-0000-00005e39257e") 
 
@@ -1848,11 +1836,13 @@
 
 (property "Description" "4.7uF 100V X7S 1210 MLCC" (at 195.58 22.86 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "MPN" "HMK325C7475KMHPE" (at 195.58 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "92cd1975-5931-4fbb-a6f6-4efad5648b22")) (pin "2" (uuid "389462df-6b05-4635-8d31-46a65473e5e3")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C108") (unit 1)))) 
+(property "MPN" "1210B475K101CT" (at 195.58 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "92cd1975-5931-4fbb-a6f6-4efad5648b22")) (pin "2" (uuid "389462df-6b05-4635-8d31-46a65473e5e3")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C108") (unit 1)))) 
 
-(property "LCSC" "C385986" (at 195.58 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC" "C7471274" (at 195.58 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Manufacturer" "TAIYO YUDEN" (at 195.58 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
+(property "Manufacturer" "Walsin" (at 195.58 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+
+(property "LCSC_Part__" "C7471274" (at 195.58 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
 
 (symbol (lib_id "power:GND") (at 195.58 25.4 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "00000000-0000-0000-0000-00005e3983af") 
 
@@ -1930,7 +1920,7 @@
 
 (property "Reference" "C107" (at 182.88 26.67 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) 
 
-(property "Value" "4.7uF 25V" (at 187.96 27.94 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) 
+(property "Value" "1uF 25V" (at 187.96 27.94 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) 
 
 (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 185.42 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
@@ -1938,13 +1928,15 @@
 
 (property "Description" "4.7uF 25V X5R 0603 MLCC" (at 185.42 22.86 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "MPN" "CL10A475KA8NQNC" (at 185.42 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "MPN" "0603X105K250NT" (at 185.42 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C69335" (at 185.42 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "f91ea76b-8eba-4681-9d7f-f62ef811676c")) (pin "2" (uuid "9ab5aabc-3978-40d0-b199-adf5bb8648af")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C107") (unit 1)))) 
+(property "LCSC Part #" "C89376" (at 185.42 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "f91ea76b-8eba-4681-9d7f-f62ef811676c")) (pin "2" (uuid "9ab5aabc-3978-40d0-b199-adf5bb8648af")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C107") (unit 1)))) 
 
-(property "LCSC" "C69335" (at 185.42 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC" "C89376" (at 185.42 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Manufacturer" "Samsung Electro-Mechanics" (at 185.42 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
+(property "Manufacturer" "FH" (at 185.42 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+
+(property "LCSC_Part__" "C89376" (at 185.42 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
 
 (symbol (lib_id "Device:R") (at 203.2 64.77 180) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "00000000-0000-0000-0000-00005e3c4147") 
 
@@ -2074,7 +2066,7 @@
 
 (property "Reference" "C103" (at 156.21 26.67 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) 
 
-(property "Value" "10uF 25V" (at 161.29 27.94 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) 
+(property "Value" "2.2uF 50V" (at 161.29 27.94 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) 
 
 (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 158.75 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
@@ -2082,19 +2074,21 @@
 
 (property "Description" "10uF 25V X5R 0805 MLCC" (at 158.75 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "MPN" "CL21A106KAYNNNE" (at 158.75 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "MPN" "CC0805KKX7R9BB225" (at 158.75 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C15850" (at 158.75 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "2" (uuid "6247e8f9-70da-4328-91fa-e506fed84993")) (pin "1" (uuid "cf1d480e-3730-42ba-beb9-c39519a0234f")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C103") (unit 1)))) 
+(property "LCSC Part #" "C125847" (at 158.75 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "2" (uuid "6247e8f9-70da-4328-91fa-e506fed84993")) (pin "1" (uuid "cf1d480e-3730-42ba-beb9-c39519a0234f")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C103") (unit 1)))) 
 
-(property "LCSC" "C15850" (at 158.75 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC" "C125847" (at 158.75 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Manufacturer" "Samsung Electro-Mechanics" (at 158.75 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
+(property "Manufacturer" "YAGEO" (at 158.75 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+
+(property "LCSC_Part__" "C125847" (at 158.75 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
 
 (symbol (lib_id "Device:C_Small") (at 173.99 22.86 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "00000000-0000-0000-0000-0000605e5e83") 
 
 (property "Reference" "C106" (at 171.45 26.67 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) 
 
-(property "Value" "4.7uF 25V" (at 176.53 27.94 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) 
+(property "Value" "1uF 25V" (at 176.53 27.94 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) 
 
 (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 173.99 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
@@ -2102,13 +2096,15 @@
 
 (property "Description" "4.7uF 25V X5R 0603 MLCC" (at 173.99 22.86 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "MPN" "CL10A475KA8NQNC" (at 173.99 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "MPN" "0603X105K250NT" (at 173.99 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C69335" (at 173.99 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "2" (uuid "a8d6bada-1ecc-4ab4-9970-dd211f1d59ba")) (pin "1" (uuid "18935c90-a0a0-4fc3-a943-58b7b4df5136")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C106") (unit 1)))) 
+(property "LCSC Part #" "C89376" (at 173.99 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "2" (uuid "a8d6bada-1ecc-4ab4-9970-dd211f1d59ba")) (pin "1" (uuid "18935c90-a0a0-4fc3-a943-58b7b4df5136")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C106") (unit 1)))) 
 
-(property "LCSC" "C69335" (at 173.99 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC" "C89376" (at 173.99 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Manufacturer" "Samsung Electro-Mechanics" (at 173.99 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
+(property "Manufacturer" "FH" (at 173.99 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+
+(property "LCSC_Part__" "C89376" (at 173.99 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
 
 (symbol (lib_id "Device:C_Small") (at 205.74 22.86 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "00000000-0000-0000-0000-0000605e5e86") 
 
@@ -2122,13 +2118,15 @@
 
 (property "Description" "4.7uF +/-10% 100V X7R 1210" (at 205.74 22.86 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "MPN" "HMK325C7475KMHPE" (at 205.74 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "MPN" "1210B475K101CT" (at 205.74 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C385986" (at 205.74 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC Part #" "C7471274" (at 205.74 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC" "C385986" (at 205.74 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC" "C7471274" (at 205.74 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Manufacturer" "Taiyo Yuden" (at 205.74 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "4d94ecae-38de-40ac-bffa-ec5d9a2553e6")) (pin "2" (uuid "493d1d14-db02-42f1-b25d-4ee1048ce555")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C112") (unit 1))))) 
+(property "Manufacturer" "Walsin" (at 205.74 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "4d94ecae-38de-40ac-bffa-ec5d9a2553e6")) (pin "2" (uuid "493d1d14-db02-42f1-b25d-4ee1048ce555")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C112") (unit 1)))) 
+
+(property "LCSC_Part__" "C7471274" (at 205.74 22.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
 
 (symbol (lib_id "power:VDC") (at 212.217 20.32 270) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "00000000-0000-0000-0000-0000605e5e8a") 
 
@@ -2213,10 +2211,6 @@
 (property "Datasheet" "" (at 87.63 127 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "" (at 87.63 127 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "379591ee-e054-46b3-bea1-cd275ddf8d21")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "#PWR0162") (unit 1))))) 
-
- 
-
- 
 
 (symbol (lib_id "Device:R") (at 63.5 55.88 270) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "00000000-0000-0000-0000-0000605e5ec5") 
 
@@ -2764,15 +2758,15 @@
 
 (property "Description" "4.7uF +/-10% 100V X7R 1210" (at 330.2 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "MPN" "HMK325C7475KMHPE" (at 330.2 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "MPN" "1210B475K101CT" (at 330.2 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC" "C385986" (at 330.2 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC" "C7471274" (at 330.2 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C385986" (at 330.2 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC Part #" "C7471274" (at 330.2 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Manufacturer" "Taiyo Yuden" (at 330.2 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "efa07a9d-99d2-40f9-b6f4-44d023d5d4db")) (pin "2" (uuid "01a3d1d5-d608-419d-af31-78a1e7796e5b")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C126") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C120") (unit 1))))) 
+(property "Manufacturer" "Walsin" (at 330.2 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "efa07a9d-99d2-40f9-b6f4-44d023d5d4db")) (pin "2" (uuid "01a3d1d5-d608-419d-af31-78a1e7796e5b")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C126") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C120") (unit 1)))) 
 
- 
+(property "LCSC_Part__" "C7471274" (at 330.2 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
 
 (symbol (lib_id "power:GND") (at 304.8 48.26 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "118dc061-5956-4bc0-ba86-a33b3d9ab462") 
 
@@ -2826,13 +2820,15 @@
 
 (property "Description" "4.7uF +/-10% 100V X7R 1210" (at 304.8 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "MPN" "HMK325C7475KMHPE" (at 304.8 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "MPN" "1210B475K101CT" (at 304.8 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC" "C385986" (at 304.8 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC" "C7471274" (at 304.8 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C385986" (at 304.8 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC Part #" "C7471274" (at 304.8 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Manufacturer" "Taiyo Yuden" (at 304.8 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "ed694398-08da-4287-8d59-a4b72b88b452")) (pin "2" (uuid "9f411685-c1ff-487a-ad79-2e157ed06853")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C122") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C119") (unit 1))))) 
+(property "Manufacturer" "Walsin" (at 304.8 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "ed694398-08da-4287-8d59-a4b72b88b452")) (pin "2" (uuid "9f411685-c1ff-487a-ad79-2e157ed06853")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C122") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C119") (unit 1)))) 
+
+(property "LCSC_Part__" "C7471274" (at 304.8 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
 
 (symbol (lib_id "power:VDC") (at 368.3 226.06 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "1f67f0dd-5b25-4afe-9bce-c2f40e18d5e5") 
 
@@ -2932,21 +2928,7 @@
 
 (property "LCSC" "C501507" (at 60.96 163.83 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C501507" (at 60.96 163.83 0) (effects (font (size 1.27 1.27)) (hide yes))) 		(pin "1"
-			(uuid "aac43608-58d7-42f1-8fac-cb0878f5bea5")
-		)
-		(pin "2"
-			(uuid "65b51843-083f-4267-9288-9a59504a7f10")
-		)
-		(pin "3"
-			(uuid "8c735f6a-762a-4dfa-a546-e9b9f070d3af")
-		)
-		(pin "4"
-			(uuid "88d906ed-1cc7-4ac9-9b4a-5da0f17c9d35")
-		)
-		(pin "5"
-			(uuid "aead305c-6e1e-4af8-83e9-a0acb656e7ea")
-		) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "Q10") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "Q8") (unit 1))))) 
+(property "LCSC Part #" "C501507" (at 60.96 163.83 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "aac43608-58d7-42f1-8fac-cb0878f5bea5")) (pin "2" (uuid "65b51843-083f-4267-9288-9a59504a7f10")) (pin "3" (uuid "8c735f6a-762a-4dfa-a546-e9b9f070d3af")) (pin "4" (uuid "88d906ed-1cc7-4ac9-9b4a-5da0f17c9d35")) (pin "5" (uuid "aead305c-6e1e-4af8-83e9-a0acb656e7ea")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "Q10") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "Q8") (unit 1))))) 
 
 (symbol (lib_id "power:GND") (at 279.4 256.54 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "35951c92-079a-41ff-8ed8-65ee00ae77a5") 
 
@@ -2984,13 +2966,15 @@
 
 (property "Description" "4.7uF +/-10% 100V X7R 1210" (at 355.6 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "MPN" "HMK325C7475KMHPE" (at 355.6 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "MPN" "1210B475K101CT" (at 355.6 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC" "C385986" (at 355.6 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC" "C7471274" (at 355.6 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C385986" (at 355.6 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC Part #" "C7471274" (at 355.6 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Manufacturer" "Taiyo Yuden" (at 355.6 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "66d6ea16-a182-44d2-b678-b6e59222bd46")) (pin "2" (uuid "e85959df-9330-4d3b-bf44-c446285f1928")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C133") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C131") (unit 1))))) 
+(property "Manufacturer" "Walsin" (at 355.6 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "66d6ea16-a182-44d2-b678-b6e59222bd46")) (pin "2" (uuid "e85959df-9330-4d3b-bf44-c446285f1928")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C133") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C131") (unit 1)))) 
+
+(property "LCSC_Part__" "C7471274" (at 355.6 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
 
 (symbol (lib_id "power:GND") (at 330.2 83.82 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "39c357bc-290c-46ff-bff4-aa7369ffe96e") 
 
@@ -3015,8 +2999,6 @@
 (property "Datasheet" "" (at 355.6 48.26 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "" (at 355.6 48.26 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "5de017f0-8a0e-4a11-adb6-2e845b3c31f5")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "#PWR0222") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "#PWR330") (unit 1))))) 
-
- 
 
 (symbol (lib_id "Device:C_Small") (at 279.4 254 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "4065a101-48d8-4539-b5ca-b9d69d6b95f4") 
 
@@ -3085,8 +3067,6 @@
 (property "Datasheet" "" (at 314.96 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "" (at 314.96 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "c3878884-009b-4bea-acd9-51a7ca73aaac")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "#PWR0209") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "#PWR344") (unit 1))))) 
-
- 
 
 (symbol (lib_id "power:GND") (at 330.2 48.26 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "5197d668-8168-49ce-b03f-fb3626b84b56") 
 
@@ -3160,13 +3140,15 @@
 
 (property "Description" "4.7uF +/-10% 100V X7R 1210" (at 381 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "MPN" "HMK325C7475KMHPE" (at 381 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "MPN" "1210B475K101CT" (at 381 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC" "C385986" (at 381 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC" "C7471274" (at 381 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C385986" (at 381 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC Part #" "C7471274" (at 381 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Manufacturer" "Taiyo Yuden" (at 381 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "38784f0f-b43a-45f3-ae4a-4af94fb28d92")) (pin "2" (uuid "d4a7e1b1-6552-48be-bc46-877e1c03132d")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C136") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C127") (unit 1))))) 
+(property "Manufacturer" "Walsin" (at 381 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "38784f0f-b43a-45f3-ae4a-4af94fb28d92")) (pin "2" (uuid "d4a7e1b1-6552-48be-bc46-877e1c03132d")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C136") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C127") (unit 1)))) 
+
+(property "LCSC_Part__" "C7471274" (at 381.0 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
 
 (symbol (lib_id "Transistor_FET:CSD18540Q5B") (at 137.16 144.78 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "5f5b16db-cd59-4ba7-8a79-49405ba4cc9f") 
 
@@ -3186,21 +3168,7 @@
 
 (property "LCSC" "C501507" (at 137.16 144.78 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C501507" (at 137.16 144.78 0) (effects (font (size 1.27 1.27)) (hide yes))) 		(pin "1"
-			(uuid "290cce6e-2425-4b1c-9d97-8c6613971818")
-		)
-		(pin "2"
-			(uuid "7b6566bb-98da-41f8-bcf2-778c87b9bceb")
-		)
-		(pin "3"
-			(uuid "05df496e-999f-4f88-9196-25a4d2f6e361")
-		)
-		(pin "4"
-			(uuid "8ab6455a-007a-43ab-8880-f1e79b794026")
-		)
-		(pin "5"
-			(uuid "871c93c8-8077-4284-8905-67abcfe06a0e")
-		) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "Q13") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "Q11") (unit 1))))) 
+(property "LCSC Part #" "C501507" (at 137.16 144.78 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "290cce6e-2425-4b1c-9d97-8c6613971818")) (pin "2" (uuid "7b6566bb-98da-41f8-bcf2-778c87b9bceb")) (pin "3" (uuid "05df496e-999f-4f88-9196-25a4d2f6e361")) (pin "4" (uuid "8ab6455a-007a-43ab-8880-f1e79b794026")) (pin "5" (uuid "871c93c8-8077-4284-8905-67abcfe06a0e")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "Q13") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "Q11") (unit 1))))) 
 
 (symbol (lib_id "Device:C_Small") (at 381 45.72 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "638ede13-62aa-491e-9896-a8f761c4802b") 
 
@@ -3214,13 +3182,15 @@
 
 (property "Description" "4.7uF +/-10% 100V X7R 1210" (at 381 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "MPN" "HMK325C7475KMHPE" (at 381 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "MPN" "1210B475K101CT" (at 381 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC" "C385986" (at 381 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC" "C7471274" (at 381 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C385986" (at 381 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC Part #" "C7471274" (at 381 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Manufacturer" "Taiyo Yuden" (at 381 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "bd1ca97e-4b58-4795-be6f-c50a1e71d637")) (pin "2" (uuid "f50ac026-af2b-4dcd-90b7-fbadfd0e6a64")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C135") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C122") (unit 1))))) 
+(property "Manufacturer" "Walsin" (at 381 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "bd1ca97e-4b58-4795-be6f-c50a1e71d637")) (pin "2" (uuid "f50ac026-af2b-4dcd-90b7-fbadfd0e6a64")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C135") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C122") (unit 1)))) 
+
+(property "LCSC_Part__" "C7471274" (at 381.0 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
 
 (symbol (lib_id "Device:C_Small") (at 355.6 81.28 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "6bd87b45-cb47-43c0-849b-0d9c4954ad8c") 
 
@@ -3234,13 +3204,15 @@
 
 (property "Description" "4.7uF +/-10% 100V X7R 1210" (at 355.6 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "MPN" "HMK325C7475KMHPE" (at 355.6 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "MPN" "1210B475K101CT" (at 355.6 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC" "C385986" (at 355.6 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC" "C7471274" (at 355.6 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C385986" (at 355.6 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC Part #" "C7471274" (at 355.6 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Manufacturer" "Taiyo Yuden" (at 355.6 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "b2718af8-bd7b-42bf-a97c-bcb93ec1d2aa")) (pin "2" (uuid "c3b5f010-bda0-4a76-a967-20e9530f26ce")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C132") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C126") (unit 1))))) 
+(property "Manufacturer" "Walsin" (at 355.6 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "b2718af8-bd7b-42bf-a97c-bcb93ec1d2aa")) (pin "2" (uuid "c3b5f010-bda0-4a76-a967-20e9530f26ce")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C132") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C126") (unit 1)))) 
+
+(property "LCSC_Part__" "C7471274" (at 355.6 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
 
 (symbol (lib_id "Transistor_FET:CSD18540Q5B") (at 137.16 163.83 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "6e8b7715-3afb-48a8-b874-07787b2e768f") 
 
@@ -3260,21 +3232,7 @@
 
 (property "LCSC" "C501507" (at 137.16 163.83 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C501507" (at 137.16 163.83 0) (effects (font (size 1.27 1.27)) (hide yes))) 		(pin "1"
-			(uuid "5a9e5b74-8052-4cbc-b280-965e45fe684d")
-		)
-		(pin "2"
-			(uuid "4d618321-9fa8-4f63-8e89-402ee1e10326")
-		)
-		(pin "3"
-			(uuid "c8f6b127-c14a-4ca7-a98d-17292bc85b34")
-		)
-		(pin "4"
-			(uuid "3dc85dcb-b698-4d32-a3ce-39dad5009c7a")
-		)
-		(pin "5"
-			(uuid "4913d58f-8cdf-451a-8841-829fd2705885")
-		) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "Q14") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "Q12") (unit 1))))) 
+(property "LCSC Part #" "C501507" (at 137.16 163.83 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "5a9e5b74-8052-4cbc-b280-965e45fe684d")) (pin "2" (uuid "4d618321-9fa8-4f63-8e89-402ee1e10326")) (pin "3" (uuid "c8f6b127-c14a-4ca7-a98d-17292bc85b34")) (pin "4" (uuid "3dc85dcb-b698-4d32-a3ce-39dad5009c7a")) (pin "5" (uuid "4913d58f-8cdf-451a-8841-829fd2705885")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "Q14") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "Q12") (unit 1))))) 
 
 (symbol (lib_id "power:VDC") (at 330.2 43.18 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "725d9e08-869b-45fd-b0ea-981398f96620") 
 
@@ -3312,13 +3270,15 @@
 
 (property "Description" "4.7uF +/-10% 100V X7R 1210" (at 279.4 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "MPN" "HMK325C7475KMHPE" (at 279.4 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "MPN" "1210B475K101CT" (at 279.4 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC" "C385986" (at 279.4 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC" "C7471274" (at 279.4 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C385986" (at 279.4 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC Part #" "C7471274" (at 279.4 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Manufacturer" "Taiyo Yuden" (at 279.4 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "f116c8ff-d42a-4e60-8f65-9d9af4aad635")) (pin "2" (uuid "66846f87-a23f-486d-a8c4-16e34eb1a4ff")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C116") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C123") (unit 1))))) 
+(property "Manufacturer" "Walsin" (at 279.4 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "f116c8ff-d42a-4e60-8f65-9d9af4aad635")) (pin "2" (uuid "66846f87-a23f-486d-a8c4-16e34eb1a4ff")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C116") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C123") (unit 1)))) 
+
+(property "LCSC_Part__" "C7471274" (at 279.4 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
 
 (symbol (lib_id "power:GND") (at 330.2 119.38 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "73dd54a5-1696-4274-b119-0a741941ca9f") 
 
@@ -3368,13 +3328,15 @@
 
 (property "Description" "4.7uF +/-10% 100V X7R 1210" (at 381 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "MPN" "HMK325C7475KMHPE" (at 381 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "MPN" "1210B475K101CT" (at 381 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC" "C385986" (at 381 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC" "C7471274" (at 381 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C385986" (at 381 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC Part #" "C7471274" (at 381 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Manufacturer" "Taiyo Yuden" (at 381 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "b1deeb94-5269-4321-be60-faac30d3bdf7")) (pin "2" (uuid "c7e3db8d-9975-4c26-92b9-a0523b0708c1")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C137") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C132") (unit 1))))) 
+(property "Manufacturer" "Walsin" (at 381 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "b1deeb94-5269-4321-be60-faac30d3bdf7")) (pin "2" (uuid "c7e3db8d-9975-4c26-92b9-a0523b0708c1")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C137") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C132") (unit 1)))) 
+
+(property "LCSC_Part__" "C7471274" (at 381.0 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
 
 (symbol (lib_id "power:VDC") (at 355.6 43.18 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "81eb1c71-cdf4-4a1d-a42d-cacfc833fa32") 
 
@@ -3418,13 +3380,15 @@
 
 (property "Description" "4.7uF +/-10% 100V X7R 1210" (at 330.2 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "MPN" "HMK325C7475KMHPE" (at 330.2 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "MPN" "1210B475K101CT" (at 330.2 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC" "C385986" (at 330.2 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC" "C7471274" (at 330.2 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C385986" (at 330.2 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC Part #" "C7471274" (at 330.2 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Manufacturer" "Taiyo Yuden" (at 330.2 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "392f9e79-7240-40e7-a491-4dbfd30589c4")) (pin "2" (uuid "0aa3015b-5a9c-4e13-881d-f69b9cd2e4ff")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C127") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C125") (unit 1))))) 
+(property "Manufacturer" "Walsin" (at 330.2 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "392f9e79-7240-40e7-a491-4dbfd30589c4")) (pin "2" (uuid "0aa3015b-5a9c-4e13-881d-f69b9cd2e4ff")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C127") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C125") (unit 1)))) 
+
+(property "LCSC_Part__" "C7471274" (at 330.2 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
 
 (symbol (lib_id "Transistor_FET:CSD18540Q5B") (at 93.98 144.78 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "92263396-7af6-4207-886e-5019bc2853ac") 
 
@@ -3444,21 +3408,7 @@
 
 (property "LCSC" "C501507" (at 93.98 144.78 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C501507" (at 93.98 144.78 0) (effects (font (size 1.27 1.27)) (hide yes))) 		(pin "1"
-			(uuid "300ed111-0c2d-45c7-a0ff-5074972dd653")
-		)
-		(pin "2"
-			(uuid "510cfb7b-2979-4b88-b7ab-10a71ecaaf81")
-		)
-		(pin "3"
-			(uuid "682343e5-4c5e-4db0-a1cc-991fa2813019")
-		)
-		(pin "4"
-			(uuid "8ed3785e-0272-44f9-9596-f03378cb173e")
-		)
-		(pin "5"
-			(uuid "2ea82b34-f33f-4cbd-871e-8123424db76c")
-		) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "Q11") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "Q9") (unit 1))))) 
+(property "LCSC Part #" "C501507" (at 93.98 144.78 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "300ed111-0c2d-45c7-a0ff-5074972dd653")) (pin "2" (uuid "510cfb7b-2979-4b88-b7ab-10a71ecaaf81")) (pin "3" (uuid "682343e5-4c5e-4db0-a1cc-991fa2813019")) (pin "4" (uuid "8ed3785e-0272-44f9-9596-f03378cb173e")) (pin "5" (uuid "2ea82b34-f33f-4cbd-871e-8123424db76c")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "Q11") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "Q9") (unit 1))))) 
 
 (symbol (lib_id "power:VDC") (at 241.3 175.26 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "926340b5-6b55-4bbe-8450-202e3cd3d087") 
 
@@ -3508,13 +3458,15 @@
 
 (property "Description" "4.7uF +/-10% 100V X7R 1210" (at 304.8 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "MPN" "HMK325C7475KMHPE" (at 304.8 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "MPN" "1210B475K101CT" (at 304.8 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC" "C385986" (at 304.8 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC" "C7471274" (at 304.8 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C385986" (at 304.8 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC Part #" "C7471274" (at 304.8 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Manufacturer" "Taiyo Yuden" (at 304.8 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "3e46e1aa-b76a-40ca-a9ea-0c7345b8ab41")) (pin "2" (uuid "76423070-a00e-4145-9278-2de719978f9f")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C124") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C129") (unit 1))))) 
+(property "Manufacturer" "Walsin" (at 304.8 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "3e46e1aa-b76a-40ca-a9ea-0c7345b8ab41")) (pin "2" (uuid "76423070-a00e-4145-9278-2de719978f9f")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C124") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C129") (unit 1)))) 
+
+(property "LCSC_Part__" "C7471274" (at 304.8 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
 
 (symbol (lib_id "power:GND") (at 72.39 97.79 270) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "9a10d2f1-765f-480d-91ac-8f90451d4cc6") 
 
@@ -3582,21 +3534,7 @@
 
 (property "LCSC" "C501507" (at 60.96 144.78 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C501507" (at 60.96 144.78 0) (effects (font (size 1.27 1.27)) (hide yes))) 		(pin "1"
-			(uuid "1ae2a500-9668-47c2-b066-9e2438e0537c")
-		)
-		(pin "2"
-			(uuid "482e4624-1c02-45f1-aed2-cf76f2a0b771")
-		)
-		(pin "3"
-			(uuid "6d34b670-b8ca-476c-bc61-d8d4f80083be")
-		)
-		(pin "4"
-			(uuid "fec6744c-d9ce-4d6c-8604-b39619e23219")
-		)
-		(pin "5"
-			(uuid "5916e6fa-ef23-4624-b869-d1aff459255c")
-		) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "Q9") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "Q7") (unit 1))))) 
+(property "LCSC Part #" "C501507" (at 60.96 144.78 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "1ae2a500-9668-47c2-b066-9e2438e0537c")) (pin "2" (uuid "482e4624-1c02-45f1-aed2-cf76f2a0b771")) (pin "3" (uuid "6d34b670-b8ca-476c-bc61-d8d4f80083be")) (pin "4" (uuid "fec6744c-d9ce-4d6c-8604-b39619e23219")) (pin "5" (uuid "5916e6fa-ef23-4624-b869-d1aff459255c")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "Q9") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "Q7") (unit 1))))) 
 
 (symbol (lib_id "Device:C_Small") (at 279.4 116.84 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "a0fbf36c-38e3-4443-94ff-8ac248eb3b04") 
 
@@ -3610,15 +3548,15 @@
 
 (property "Description" "4.7uF +/-10% 100V X7R 1210" (at 279.4 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "MPN" "HMK325C7475KMHPE" (at 279.4 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "MPN" "1210B475K101CT" (at 279.4 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC" "C385986" (at 279.4 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC" "C7471274" (at 279.4 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C385986" (at 279.4 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC Part #" "C7471274" (at 279.4 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Manufacturer" "Taiyo Yuden" (at 279.4 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "33a15488-8cff-4e63-9a8f-c1d3b367bfa2")) (pin "2" (uuid "337dc76b-9c3a-4599-9f8b-f269daa3280d")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C117") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C128") (unit 1))))) 
+(property "Manufacturer" "Walsin" (at 279.4 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "33a15488-8cff-4e63-9a8f-c1d3b367bfa2")) (pin "2" (uuid "337dc76b-9c3a-4599-9f8b-f269daa3280d")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C117") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C128") (unit 1)))) 
 
- 
+(property "LCSC_Part__" "C7471274" (at 279.4 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
 
 (symbol (lib_id "power:VDC") (at 254 175.26 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "a4a695d8-69c0-49bb-a2e1-85fca9ae7153") 
 
@@ -3692,13 +3630,15 @@
 
 (property "Description" "4.7uF +/-10% 100V X7R 1210" (at 355.6 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "MPN" "HMK325C7475KMHPE" (at 355.6 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "MPN" "1210B475K101CT" (at 355.6 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC" "C385986" (at 355.6 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC" "C7471274" (at 355.6 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C385986" (at 355.6 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC Part #" "C7471274" (at 355.6 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Manufacturer" "Taiyo Yuden" (at 355.6 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "a6ace2e3-d9f0-490f-b0ce-95c27aa3843e")) (pin "2" (uuid "854ad2e6-6ea7-4760-8afa-76cf4daad591")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C131") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C121") (unit 1))))) 
+(property "Manufacturer" "Walsin" (at 355.6 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "a6ace2e3-d9f0-490f-b0ce-95c27aa3843e")) (pin "2" (uuid "854ad2e6-6ea7-4760-8afa-76cf4daad591")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C131") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C121") (unit 1)))) 
+
+(property "LCSC_Part__" "C7471274" (at 355.6 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
 
 (symbol (lib_id "Device:C_Small") (at 279.4 45.72 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "b23d7c73-1aed-4ec4-bf5b-fc5d50770516") 
 
@@ -3712,13 +3652,15 @@
 
 (property "Description" "4.7uF +/-10% 100V X7R 1210" (at 279.4 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "MPN" "HMK325C7475KMHPE" (at 279.4 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "MPN" "1210B475K101CT" (at 279.4 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC" "C385986" (at 279.4 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC" "C7471274" (at 279.4 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C385986" (at 279.4 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC Part #" "C7471274" (at 279.4 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Manufacturer" "Taiyo Yuden" (at 279.4 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "83d0b497-852b-4f03-841c-88d260847541")) (pin "2" (uuid "61ca8639-c61f-4d60-9ebe-49eacea71f22")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C115") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C118") (unit 1))))) 
+(property "Manufacturer" "Walsin" (at 279.4 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "83d0b497-852b-4f03-841c-88d260847541")) (pin "2" (uuid "61ca8639-c61f-4d60-9ebe-49eacea71f22")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C115") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C118") (unit 1)))) 
+
+(property "LCSC_Part__" "C7471274" (at 279.4 45.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
 
 (symbol (lib_id "power:GND") (at 228.6 180.34 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "b241d8e1-2f5a-44a9-8925-4418b7e1a550") 
 
@@ -3780,8 +3722,6 @@
 
 (property "Description" "" (at 279.4 231.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "8563674c-2c0b-4e74-a8ca-f3bb0950cdce")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "#PWR0196") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "#PWR350") (unit 1))))) 
 
- 
-
 (symbol (lib_id "Device:C_Small") (at 304.8 81.28 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "c72fb3eb-ee1d-4da3-b2a9-93c7e121498e") 
 
 (property "Reference" "C123" (at 308.14 80.01 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) 
@@ -3794,13 +3734,15 @@
 
 (property "Description" "4.7uF +/-10% 100V X7R 1210" (at 304.8 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "MPN" "HMK325C7475KMHPE" (at 304.8 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "MPN" "1210B475K101CT" (at 304.8 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC" "C385986" (at 304.8 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC" "C7471274" (at 304.8 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C385986" (at 304.8 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC Part #" "C7471274" (at 304.8 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Manufacturer" "Taiyo Yuden" (at 304.8 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "518e5a1a-b1ed-444f-b656-bdda7743a590")) (pin "2" (uuid "b97627b6-18c2-484b-b2f1-65395e02879c")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C123") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C124") (unit 1))))) 
+(property "Manufacturer" "Walsin" (at 304.8 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "518e5a1a-b1ed-444f-b656-bdda7743a590")) (pin "2" (uuid "b97627b6-18c2-484b-b2f1-65395e02879c")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C123") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C124") (unit 1)))) 
+
+(property "LCSC_Part__" "C7471274" (at 304.8 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
 
 (symbol (lib_id "power:VDC") (at 279.4 43.18 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "c7358301-512e-4cad-b3f7-41c30642f339") 
 
@@ -3826,13 +3768,15 @@
 
 (property "Description" "4.7uF +/-10% 100V X7R 1210" (at 330.2 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "MPN" "HMK325C7475KMHPE" (at 330.2 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "MPN" "1210B475K101CT" (at 330.2 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC" "C385986" (at 330.2 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC" "C7471274" (at 330.2 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C385986" (at 330.2 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "LCSC Part #" "C7471274" (at 330.2 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Manufacturer" "Taiyo Yuden" (at 330.2 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "edde8e92-106e-40b3-a474-b9575733e678")) (pin "2" (uuid "ea5c75e0-2435-4b7d-835f-2b561d46fb6f")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C128") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C130") (unit 1))))) 
+(property "Manufacturer" "Walsin" (at 330.2 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "edde8e92-106e-40b3-a474-b9575733e678")) (pin "2" (uuid "ea5c75e0-2435-4b7d-835f-2b561d46fb6f")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "C128") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "C130") (unit 1)))) 
+
+(property "LCSC_Part__" "C7471274" (at 330.2 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))) 
 
 (symbol (lib_id "power:VDC") (at 381 43.18 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "ce78256f-e5ee-4b35-9c3d-71d0684cd2db") 
 
@@ -3958,8 +3902,6 @@
 
 (property "Description" "" (at 355.6 119.38 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "9ed5aedf-7a9f-432a-9366-98ed52f44879")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "#PWR0226") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "#PWR340") (unit 1))))) 
 
- 
-
 (symbol (lib_id "power:GND") (at 279.4 48.26 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "e6ea68d0-34f0-4a75-bb52-0344b10273b6") 
 
 (property "Reference" "#PWR0190" (at 282.74 48.26 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) 
@@ -4026,21 +3968,7 @@
 
 (property "LCSC" "C501507" (at 93.98 163.83 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "LCSC Part #" "C501507" (at 93.98 163.83 0) (effects (font (size 1.27 1.27)) (hide yes))) 		(pin "1"
-			(uuid "9ebb5598-cebb-40cf-bbb0-c19c1fce5d16")
-		)
-		(pin "2"
-			(uuid "3a8d248f-0f93-47ed-82fe-69d261b1e942")
-		)
-		(pin "3"
-			(uuid "0cec8f62-3e74-4d93-a092-98126c4c68f4")
-		)
-		(pin "4"
-			(uuid "3a80d937-20d3-44f8-8135-d46278c34d56")
-		)
-		(pin "5"
-			(uuid "041425cf-3f11-4784-a231-c83d85e04963")
-		) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "Q12") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "Q10") (unit 1))))) 
+(property "LCSC Part #" "C501507" (at 93.98 163.83 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "9ebb5598-cebb-40cf-bbb0-c19c1fce5d16")) (pin "2" (uuid "3a8d248f-0f93-47ed-82fe-69d261b1e942")) (pin "3" (uuid "0cec8f62-3e74-4d93-a092-98126c4c68f4")) (pin "4" (uuid "3a80d937-20d3-44f8-8135-d46278c34d56")) (pin "5" (uuid "041425cf-3f11-4784-a231-c83d85e04963")) (instances (project "bldc_motor_cntroller_v9_26" (path "/d07af570-fd02-483e-846e-05c88e7d86cb/00000000-0000-0000-0000-00006062dc24" (reference "Q12") (unit 1))) (project "" (path "/de23ea68-072a-4458-9add-0e9ce951c5bf" (reference "Q10") (unit 1))))) 
 
 (symbol (lib_id "power:VDC") (at 381 78.74 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "fc6c44cd-f0ba-41e9-8f0b-e7600414b691") 
 
@@ -4068,17 +3996,9 @@
 
 (property "MPN" "ERJ-P08F33R0V" (at 205.74 12.7 0) (effects (font (size 1.27 1.27)) hide)) 
 
-(property "Manufacturer" "Panasonic" (at 205.74 12.7 0) (effects (font (size 1.27 1.27)) hide))
-		(property "LCSC" "C3934661"
-			(at 205.74 12.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	) 
+(property "Manufacturer" "Panasonic" (at 205.74 12.7 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C3934661" (at 205.74 12.7 0) (effects (font (size 1.27 1.27)) (hide yes)))) 
 
 (wire (pts 
 
