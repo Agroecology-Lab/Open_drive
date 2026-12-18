@@ -1,0 +1,13 @@
+(version 1)
+(rule "HV_Power_Clearance_Outside_FinePitch_ICs"
+  (condition "A.NetClass == 'Power' && A.NetName != 'GND' && B.NetClass != 'Power' && (A.Type == 'track' || B.Type == 'track') && !A.insideCourtyard('U7') && !A.insideCourtyard('U8') && !A.insideCourtyard('U9') && !A.insideCourtyard('U13') && !B.insideCourtyard('U7') && !B.insideCourtyard('U8') && !B.insideCourtyard('U9') && !B.insideCourtyard('U13')")
+  (constraint clearance (min 0.25mm)))
+(rule "Phase_Clearance_Outside_FinePitch_ICs"
+  (condition "A.NetClass == 'Phase' && B.NetClass != 'Phase' && (A.Type == 'track' || B.Type == 'track') && !A.insideCourtyard('U7') && !A.insideCourtyard('U8') && !A.insideCourtyard('U9') && !A.insideCourtyard('U13') && !B.insideCourtyard('U7') && !B.insideCourtyard('U8') && !B.insideCourtyard('U9') && !B.insideCourtyard('U13')")
+  (constraint clearance (min 0.30mm)))
+(rule "JLCPCB_NPTH_Hole_Clearance"
+  (condition "A.Pad_Type == 'NPTH'")
+  (constraint hole_clearance (min 0.25mm)))
+(rule "HV_Pour_to_HV_Pour_Clearance"
+  (condition "(A.NetClass == 'Phase' || A.NetName == 'VDC') && (B.NetClass == 'Phase' || B.NetName == 'VDC') && A.Type == 'Zone' && B.Type == 'Zone'")
+  (constraint clearance (min 0.5mm)))
