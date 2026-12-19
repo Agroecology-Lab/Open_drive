@@ -23,13 +23,13 @@ Use the canonical [`bldc_motor_cntroller`](https://github.com/Agroecology-Lab/Op
 | Current sense | 4 × 0.5 mΩ 6 W 1% 2512 shunts (`R31`, `R35`, `R52`, `R56`), `DRV8301` internal CSAs |
 | DC bus & motor connectors | `XT90` (`J1`), 2 × `MR60PB-M` (`J3` = M0, `J4` = M1), `DB910-7.62-2P` (`J2`) brake resistor |
 | Bulk capacitance | 64 × 4.7 µF 100 V 1210 MLCCs (`C7471274`; includes the `PVDD1` filter caps `C63`, `C108`) + 4 × 100 µF 100 V SMD electrolytics (`C49`–`C52`) + 13 × 100 nF 100 V 0603 HF caps + 6 × 1 µF 100 V 0805 caps (`C90`, `C91`, `C95`, `C129`, `C130`, `C134`) |
-| Hardware OVP & brake chopper | `Q1`, `Q2` (`BSC030N08NS5`, `C501507`), `LM5109BSD/NOPB` (`U2`, `C544701`, WSON-8), `SN74LVC1G97DBVR` shoot-through interlock (`U12`, `C128411`), `LM393BIDR` (`U1`) + `LM4040` 2.5 V ref (`D2`); trips at 54.5 V / releases at 53.5 V (`R1` = 205 kΩ 0.1 %, `R2` = 10 kΩ, `R10` = 665 kΩ); ~200 ns symmetric post-interlock dead-time (`U19`/`U21` `SN74LVC1G17`, `R79`/`R80` 470 Ω, `D10`/`D11` `BAT54J`, `C163`/`C164` 470 pF); `5.0SMDJ51A` TVS (`D1`) |
+| Hardware OVP & brake chopper | `Q1`, `Q2` (`BSC030N08NS5`, `C501507`), `LM5109BSD/NOPB` (`U2`, `C544701`, WSON-8), `SN74LVC1G97DBVR` shoot-through interlock (`U12`, `C128411`), `LM393BIDR` (`U1`) + `LM4040` 2.5 V ref (`D2`); trips at 54.5 V / releases at 53.5 V (`R1` = 205 kΩ 0.1 %, `R2` = 10 kΩ, `R10` = 680 kΩ); ~200 ns symmetric post-interlock dead-time (`U19`/`U21` `SN74LVC1G17`, `R79`/`R80` 470 Ω, `D10`/`D11` `BAT54J`, `C163`/`C164` 470 pF); `5.0SMDJ51A` TVS (`D1`) |
 | Logic supply | +5 V from `U7` buck (`L1` 33 µH, `D6` `MBR2H100SFT3G`); +3.3 V from `U3` (`SPX3819M5-L-3-3`); +3.3 VA analog from `U4` (`LP5907MFX-3.3`); always-on +10.8 V for `U2` from `U13` (`TPS7A4001DGNR`, 100 V LDO) |
 | USB | USB-C (`J5`), `USBLC6-2SC6` ESD (`U11`), `SMF5.0A` TVS (`D8`); VBUS via `F1` (500 mA) and `D7` (`MBR2H100SFT3G`) into +5 V |
 | CAN | `SN65HVD232` transceiver (`U10`), two parallel connectors (`J8`, `J9`), 120 Ω termination (`R65`) selectable with solder jumper `JP1` (`CAN_TERM`) |
 | Temperature sensing | 10 kΩ 0402 NTC (`C77131`): `TH1` (`AUX_TEMP`), `TH3` (`M0_TEMP`), `TH5` (`M1_TEMP`) routed to MCU |
 | PCB | 6 layers (1 oz outer / 1 oz inner), 1.6 mm, ENIG, 240 × 100 mm; 4 × M4 corner holes (`H2`, `H3`, `H5`, `H6`), 2 × M3 heatsink holes (`H1`, `H4`) |
-| Assembly | JLCPCB single-sided (top side only, 317 populated components across 84 BOM lines; 24 `DNP` parts excluded; 1 line still needs an LCSC code, see Known issues) |
+| Assembly | JLCPCB single-sided (top side only, 317 populated components across 84 BOM lines; 24 `DNP` parts excluded; 0 blank LCSC codes) |
 
 Firmware is not included in this repository.
 
@@ -71,11 +71,11 @@ KiCad 10 hierarchical sheets in `bldc_motor_cntroller_v9_27/` (also synced under
 
 ## Changes since `v9_26`
 
-- **OVP thresholds retuned:** `R1` 196 kΩ → 205 kΩ 0.1 % (`C667180`) and `R10` 680 kΩ → 665 kΩ; trip/release moves from 52.2 V / 51.3 V to 54.5 V / 53.5 V.
+- **OVP thresholds retuned:** `R1` 196 kΩ → 205 kΩ 0.1 % (`C667180`) with `R10` kept at 680 kΩ (`C4131`); trip/release moves from 52.2 V / 51.3 V to 54.5 V / 53.5 V.
 - **OVP dead-time network added:** `U19`–`U21` (`SN74LVC1G17`), `R79`/`R80`, `D10`/`D11`, `C163`/`C164`.
 - **Clock:** ceramic resonator replaced by an 8 MHz 3225 crystal (`Y1`) with 15 pF load caps `C166`/`C167`.
 - **Gate-path resistors:** `R30`, `R34`, `R51`, `R55`, `R81`, `R82`, `R89`, `R90` are 60.4 Ω (`C137954`). The v9_26 BOM used `C25079`, which is the 120 Ω part; do not reuse it for these.
-- **Buck inductor:** `L1` changed to a 10 × 10 mm 33 µH shielded part (Bourns `SRP1038C` footprint).
+- **Buck inductor:** `L1` footprint is 10 × 10 mm for a 33 µH shielded inductor (Bourns `SRP1038C`, now end-of-life); the BOM uses cjiang `FXC1040-330M` (`C191163`, 11 × 10 mm).
 - **CAN:** `JP1` (`CAN_TERM`) solder jumper added.
 - **Debug:** `TP13` (`NRST`) test point added; `D12`–`D23` (`1N4148WT`) and `R83`–`R96` (10 kΩ) are `DNP`.
 
@@ -92,8 +92,8 @@ KiCad 10 hierarchical sheets in `bldc_motor_cntroller_v9_27/` (also synced under
 
 ## Known issues (`v9_27`)
 
-- **`R10` (665 kΩ, 0402) has no JLCPCB part number yet.** No 0402 665 kΩ was found in the JLCPCB library. Options: order the part separately and consign it, change `R10` to an in-stock 0402 value (this moves the OVP release point; recompute it), or move it to 0603 (`C667846`).
-- **`L1` is a substitute.** Bourns `SRP1038C-330M` is end-of-life (replacement `SRP1038CC-330M`) and is not on JLCPCB. The BOM uses FANGCHENG `FCH1040-330M` (`C20415547`, 33 µH, 4 A / 5 A sat, 11.5 × 10.5 mm). Confirm its land pattern against the board footprint before ordering.
+- **`L1` is a substitute.** Bourns `SRP1038C-330M` is end-of-life (replacement `SRP1038CC-330M`) and is not on JLCPCB. The BOM uses cjiang `FXC1040-330M` (`C191163`, 33 µH, 3.5 A / 5 A sat, 112 mΩ, 11 × 10 mm). Fallback: FANGCHENG `FCH1040-330M` (`C20415547`, 11.5 × 10.5 mm). Compare the datasheet land pattern with the `L1` footprint (pads 3.55 × 3.5 mm at ±4.475 mm) before ordering.
+- **`R10` value:** set `R10` to 680 kΩ in the schematic (it currently reads 665 kΩ); trip/release becomes 54.50 V / 53.51 V.
 - **Check the file revisions before tagging a release:** the schematic title block, the PCB title block and the file names should all read `v9_27`.
 
 ## Bring-Up & Operating Notes
